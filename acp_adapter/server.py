@@ -746,6 +746,8 @@ class HermesACPAgent(acp.Agent):
 
             from agent.model_metadata import estimate_messages_tokens_rough
 
+import utils.transport
+import utils.session
             original_count = len(state.history)
             approx_tokens = estimate_messages_tokens_rough(state.history)
             original_session_db = getattr(agent, "_session_db", None)
